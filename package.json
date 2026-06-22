@@ -1,0 +1,13 @@
+{
+  "name": "mern-task-manager",
+  "version": "1.0.0",
+  "description": "MERN stack task management application",
+  "scripts": {
+    "server": "cd server && npm run dev",
+    "client": "cd client && npm start",
+    "dev": "concurrently \"npm run server\" \"npm run client\""
+  },
+  "keywords": ["mern", "mongodb", "express", "react", "nodejs"],
+  "author": "mudassermushtaq009",
+  "license": "MIT"
+}
